@@ -1,0 +1,6 @@
+{
+  "name": "BacHaïti+ IA",
+  "description": "Une plateforme éducative moderne pour les élèves haïtiens avec un tuteur IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
